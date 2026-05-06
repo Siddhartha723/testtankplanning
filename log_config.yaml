@@ -1,0 +1,32 @@
+version: 1
+formatters:
+  simple:
+    format: '%(asctime)s - %(levelname)s - %(name)s - %(funcName)s - %(message)s'
+handlers:
+  file:
+    class: logging.FileHandler
+    formatter: simple
+    mode: w
+    level: DEBUG
+  qtfile:
+    class: logging.FileHandler
+    formatter: simple
+    mode: w
+    level: DEBUG
+  console:
+    class: logging.StreamHandler
+    level: DEBUG
+    formatter: simple
+    stream: ext://sys.stdout
+loggers:
+  PyQt5.uic.uiparser:
+    level: ERROR
+    handlers: [ qtfile ]
+  PyQt5.uic.properties:
+    level: ERROR
+    handlers: [ qtfile ]
+root:
+  level: DEBUG
+  handlers: [ console, file ]
+
+disable_existing_loggers: False

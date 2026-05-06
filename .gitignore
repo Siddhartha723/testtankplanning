@@ -1,0 +1,23 @@
+/build/
+/dist/
+/logs/
+
+*.pyc
+
+/table_conversion.csv
+/user_config.yaml
+
+.wixobj
+version
+versionuuid
+
+/packaging/files.wxs
+
+/STWixUI_InstallDir.wixobj
+/STShortcutDlg.wixobj
+/files.wixobj
+/Arla Tank Planning Tool 0.9 Installer.wixpdb
+/Arla Tank Planning Tool 0.9 Installer.msi
+/package.wixobj
+/.env
+/user_config_test.yaml

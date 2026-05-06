@@ -1,0 +1,59 @@
+app:
+  DATE_FORMAT: '%Y-%m-%d %H:%M:%S'
+  DEBUG: false
+  FAST_LOAD: false
+  REPLACE_TEST_NAMES: false
+  LIVE_DATA_BATCH_SIZE: 30
+  GLOBAL_ATTEMPT_COUNT: 7
+app_colors:
+  CIP_COLOR: BLUE_3
+  MAINTENANCE_COLOR: BLUE_3
+  BREAKDOWN_COLOR: BLUE_3
+  CUSTOM_NON_TASK_COLOR: BLUE_3
+  DATETIME_MARKER_COLOR: '#CC0000'
+  DAY_COLOR: '#C7D9E7'
+  RESOURCE_CLOSED_COLOR: '#88888888'
+  RESOURCE_LABEL_COLOR: '#000000'
+  RESOURCE_SIDEBAR_COLOR: '#eeeeee'
+  RESOURCE_SIDEBAR_HEADER_COLOR: '#555555'
+  RESOURCE_TYPE_LABEL_COLOR: '#ffffff'
+  ROW_COLORS:
+  - '#11000000'
+  - '#22000000'
+  TASK_HIDDEN_COLOR: '#000000'
+  TASK_INVALID_COLOR: red
+  TASK_VALID_COLOR: '#00461B'
+  MINOR_TICK_COLOR: '#55000000'
+  MAJOR_TICK_COLOR: black
+backend:
+  BACKUP_SAVE_PATH: Backup Plan Folder\
+  BACKUP_TEMPLATE_PATH: Backup_Plan_Template.xlsm
+  VOLUME_TEMPLATE_PATH: Volumes_Template.xlsx
+  MII_SQL_SERVER_CONNECTION_STRING: Driver={$sql_driver$};Server={10.196.100.222};Encrypt=Yes;TrustServerCertificate=Yes;Database={SiteDB};UID=$user$;PWD=$pwd$;
+  TOOL_SQL_SERVER_CONNECTION_STRING_TEST: Driver={$sql_driver$};Server={tcp:az-ps-pr-sql-001.database.windows.net};Encrypt=Yes;Database={AZ-SD-TS-TankPlanning};Authentication=ActiveDirectoryInteractive;UID=$user$@arlafoods.com;
+  TOOL_SQL_SERVER_CONNECTION_STRING_PROD: Driver={$sql_driver$};Server={tcp:az-ps-pr-sql-002.database.windows.net};Encrypt=Yes;Database={AZ-SD-PR-TankPlanning};Authentication=ActiveDirectoryInteractive;UID=$user$@arlafoods.com;
+  PASSWORD_STATE_URL: https://passwordstate.centralorg.net:9119
+graphics:
+  DAY_HOURS_BAR_HEIGHT: 60
+  MINIMUM_SCALE: 0.25
+  MINUTE_WIDTH: 1
+  RESOURCE_BAR_HEIGHT: 22
+  RESOURCE_SIDEBAR_WIDTH: 300
+  RESOURCE_VERTICAL_SPACE: 2
+  SCENE_HEIGHT: 6000
+  SCENE_WIDTH: 4000
+  SNAP_MINUTES: 30
+  TASK_BAR_HEIGHT: 22
+  TICK_MINUTES: 30
+  ZOOM_FACTOR: 1.001
+master_data:
+  PRODUCT_TYPE:
+  - Finished good
+  - Semi-finished
+  RESOURCE_RESOURCE_TYPE:
+  - Resource
+  - Storage
+  - Batch job
+  COLOR_TEXT:
+  - white
+  - black
